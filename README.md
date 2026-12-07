@@ -11,7 +11,7 @@
 </picture>
 
 <!-- profile:auto:fig1-caption:start -->
-**Fig. 1 | How the projects fit together.** **a**, An agent run from request to merged change. Blue boxes are my projects; grey boxes are the tools they connect. A patch that fails PatchWarden's checks goes back to the agent instead of landing. **b**, Stars per repository, for the 8 of my 14 original repositories that have any. **c**, Every tagged release of the eight projects in Table 1, June–November 2026 (58 in total).
+**Fig. 1 | How the projects fit together.** **a**, An agent run from request to merged change. Blue boxes are my projects; grey boxes are the tools they connect. A patch that fails PatchWarden's checks goes back to the agent instead of landing. **b**, Stars per repository, for the 8 of my 14 original repositories that have any. **c**, Every tagged release of the eight projects in Table 1, June–December 2026 (58 in total).
 <!-- profile:auto:fig1-caption:end -->
 
 <br />
